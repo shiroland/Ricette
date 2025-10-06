@@ -1,0 +1,5 @@
+{
+  "name": "Pantry Chef AI",
+  "description": "An intelligent recipe generator that creates delicious meal ideas based on the ingredients you already have in your pantry. Powered by Gemini.",
+  "requestFramePermissions": []
+}
